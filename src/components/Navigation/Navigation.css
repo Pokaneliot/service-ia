@@ -1,0 +1,13 @@
+nav{position:fixed;top:0;left:0;right:0;z-index:200;background:rgba(6,4,15,.85);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 40px rgba(0,0,0,.6)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:0 auto;padding:0 32px;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.1rem;letter-spacing:.07em}
+.logo-icon{width:28px;height:28px;background:linear-gradient(135deg,var(--purple-vivid),var(--purple-glow));clip-path:polygon(50% 0%,100% 50%,50% 100%,0% 50%);animation:glowPulse 3s ease-in-out infinite}
+@keyframes glowPulse{0%,100%{filter:drop-shadow(0 0 6px var(--purple-vivid))}50%{filter:drop-shadow(0 0 16px var(--purple-glow))}}
+.nav-links{display:flex;gap:32px;font-size:.84rem;font-weight:500;color:var(--text-sub)}
+.nav-links a{position:relative;padding-bottom:3px;transition:color .2s}
+.nav-links a::after{content:'';position:absolute;bottom:-4px;left:0;width:0;height:2px;background:var(--purple-vivid);border-radius:2px;transition:width .25s}
+.nav-links a:hover,.nav-links a.active{color:var(--text-main)}
+.nav-links a:hover::after,.nav-links a.active::after{width:100%}
+.btn-login{background:transparent;color:var(--text-main);font-weight:700;font-size:.84rem;padding:9px 24px;border-radius:8px;border:2px solid var(--purple-vivid);cursor:pointer;transition:all .2s}
+.btn-login:hover{background:rgba(124,58,237,.2);box-shadow:0 0 20px rgba(124,58,237,.3)}

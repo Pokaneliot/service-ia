@@ -1,0 +1,15 @@
+#faq{position:relative;z-index:1;padding:110px 0;background:rgba(6,4,15,.99)}
+#faq h2{font-size:2.6rem;font-weight:900;margin-bottom:56px}
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.faq-item{border-top:1px solid var(--border);padding:22px 4px;cursor:pointer;transition:background .15s}
+.faq-item:hover{background:rgba(124,58,237,.04)}
+.faq-q{font-size:.77rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--text-sub);display:flex;justify-content:space-between;align-items:center;gap:12px;transition:color .2s}
+.faq-q .chevron{color:var(--purple-vivid);font-size:.8rem;transition:transform .22s;flex-shrink:0;width:24px;height:24px;border-radius:50%;border:1px solid rgba(124,58,237,.28);display:flex;align-items:center;justify-content:center}
+.faq-item.open .faq-q .chevron{transform:rotate(180deg);background:rgba(124,58,237,.18)}
+.faq-item.open .faq-q{color:var(--text-main)}
+.faq-a{font-size:.83rem;color:var(--text-dim);line-height:1.78;margin-top:12px;display:none}
+.faq-item.open .faq-a{display:block}
+
+@media(max-width:960px){
+  .faq-grid{grid-template-columns:1fr}
+}

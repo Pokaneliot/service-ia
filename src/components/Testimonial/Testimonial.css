@@ -1,0 +1,12 @@
+#testimonial{position:relative;z-index:1;padding:76px 0;background:rgba(17,13,36,.95);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.testi-inner{text-align:center;max-width:720px;margin:0 auto}
+.quote-icon{font-size:4.5rem;line-height:1;color:var(--purple-vivid);opacity:.35;font-family:Georgia,serif;margin-bottom:-10px;display:block}
+blockquote{font-size:1.15rem;font-style:italic;line-height:1.85;color:var(--text-sub);margin-bottom:30px}
+.testi-author{display:flex;align-items:center;justify-content:center;gap:16px}
+.avatar{width:50px;height:50px;border-radius:50%;overflow:hidden;border:2px solid var(--purple-vivid);flex-shrink:0}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.author-info strong{display:block;font-size:.92rem;font-weight:700}
+.author-info span{font-size:.78rem;color:var(--text-dim)}
+.testi-dots{display:flex;gap:8px;justify-content:center;margin-top:32px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--text-dim);cursor:pointer;transition:all .25s}
+.dot.active{background:var(--purple-vivid);width:26px;border-radius:4px}
